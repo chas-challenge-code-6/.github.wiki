@@ -1,77 +1,97 @@
-_**Remove this text and send it our teachers for approval, last date to send this is: 21 mars 2025, 15.00**_
-<br>
-<br>
-<br>
+# Project Sentinel – Smart
 
-Mall som vi kan fylla i tillsammans
+## Arbetsmiljösensor för Riskfyllda Yrken
 
-## **1\. Introduktion och Bakgrund**
+### 1. Introduktion och Bakgrund
 
-Detta projekt syftar till att utveckla ett robust och skalbart system för \[beskriv syftet med projektet\]. Behovet av detta system har identifierats baserat på \[beskriv problem eller möjligheter som motiverar projektet\]. Projektet ska leverera en lösning som är både tekniskt hållbar och användarvänlig.
+### Syfte och mål
+Project Sentinel syftar till att skapa en intelligent och proaktiv säkerhetslösning för yrken med hög arbetsmiljörisk. Genom att använda avancerade IoT-sensorer och dataanalys ska systemet identifiera och varna för potentiella risker i realtid. Detta minskar antalet olyckor och skapar en tryggare arbetsmiljö.
 
-## **2\. Val av Teknologi och Arkitektur**
+### Problembeskrivning
 
-**Teknologistack:**
+Många yrkesgrupper utsätts dagligen för risker som farliga gaser, buller, temperaturväxlingar och fallolyckor. Nuvarande säkerhetsåtgärder är ofta reaktiva snarare än proaktiva. Project Sentinel adresserar detta genom att:
 
-* Backend: \[Ex. C++, Node.js, Python\]  
-* Frontend: \[Ex. React, Angular, Vue\]  
-* Databas: \[Ex. PostgreSQL, MongoDB, MySQL\]  
-* DevOps: \[Ex. Docker, Kubernetes, Jenkins\]  
-* Övriga verktyg: \[Ex. GitHub, JIRA, CI/CD-pipelines\]
+* Upptäcka arbetsmiljörisker i realtid.
+* Automatiskt varna användare och arbetsledare vid potentiella hot.
+* Analysera historiska data för att identifiera riskmönster och förebygga framtida olyckor.
 
-**Arkitektur:**
+### Målgrupp
+* Bygg- och anläggningsbranschen
+* Industri- och produktionssektorn
+* Brandmän och räddningstjänst
+* Sjukvårdspersonal och akutsjukvård
+* Transport- och logistiksektorn
 
-* Mikrotjänstarkitektur eller monolitisk arkitektur beroende på projektets behov  
-* Skalbar och modulär design  
-* API-baserad kommunikation
+## 2. Val av Teknologi och Arkitektur
+### Teknologier
+Frontend: React Native för mobilapp (iOS & Android) Backend: Node.js med Express, PostgreSQL IoT & Hårdvara: Raspberry Pi/ESP32, LoRaWAN/LTE/WiFi Systemarkitektur
+* Frontend: Mobilapplikation för realtidsdata, varningar och historisk analys.
+* Backend: API för datainsamling och bearbetning.
+* IoT-enheter: Sensorer för gas, temperatur, buller, fall och hjärtfrekvens.
 
-## **3\. Teamstruktur och Ansvarsområden**
+### API och Databasstruktur
+* API-endpoints: Autentisering, datainsamling, varningar, statistik.
+* Databas: PostgreSQL med tabeller för användare, sensordata, incidenter.
 
-**Projektteamet består av:**
+## 3. Teamstruktur och Ansvarsområden
 
-* **Projektledare** – ansvarar för planering, koordinering och leverans  
-* **Backend-utvecklare** – utvecklar och optimerar serverlogik och databasinteraktion  
-* **Frontend-utvecklare** – bygger användargränssnitt och interaktivitet  
-* **Testare** – ansvarar för kvalitetssäkring och testning  
-* **DevOps-ingenjör** – hanterar infrastruktur, deployment och CI/CD-pipelines
+### Samarbete
+* Gemensam projektplan och dagliga standups.
+* Sprintbaserad utveckling med 2-veckors iterationer.
+* Veckovisa retrospektiv och sprintavslut.
 
-## **4\. Arbetsmetodik och Verktyg**
+## 4. Arbetsmetodik och Verktyg
+* Agil metodik: Scrum med sprintplanering, standups, retrospektiv.
+* Kodhantering: GitHub (pull requests, code reviews, branches).
+* Kommunikation: Discord
+* Sprintplanering: GitHub projects
 
-* **Agil metodik (Scrum/Kanban)** för att säkerställa flexibilitet och snabb anpassning  
-* **Dagliga stand-up-möten** för att följa upp framsteg och utmaningar  
-* **Sprintplanering och retrospektiv** för kontinuerlig förbättring  
-* **Versionshantering via Git** för spårbarhet och kodhantering
+## 5. Tidsplan och Milstolpar
+Roll Teammedlemmar Ansvarsområden
+Frontend Hannele, Rebecka UI/UX, mobilapp, API-integration
+Fullstack Simon, Chie, Elin, Milton Backend, databas, API, autentisering
+Systemutveckling Eric, Fredrik, Filip,
+Chengjun
+Sensorer, datahantering,
+kommunikation
+Vecka Aktivitet Teamuppgifter
+10 Kickoff, brainstorming,
+teamindelning
+Alla team deltar i projektplanering och val av
+teknologier
+11-12 Research, val av hårdvara,
+arkitekturplanering
+Frontend: Skapa wireframes och UI-design;
+Backend: Definiera API-struktur; IoT: Testa och
+välja sensorer
+12 Projektplan färdig & godkänd Alla team slutför projektplan och presenterar för
+godkännande
+13-16 Utveckling av frontend, backend
+och IoT-komponenter
+Frontend: Implementera grundläggande UI/UX;
+Backend: Skapa API och databaser; IoT:
+Programmering av sensorer och datainsamling
+17-19 Integration och testning
+Frontend & Backend: API-integration; IoT &
+Backend: Datakommunikation mellan sensor och
+moln
+20-21 Optimering och slutförande Alla team arbetar med prestandaförbättringar och
+buggrättningar
+22 Testning och kvalitetssäkring Testning av hela systemet med verkliga scenarion
+23 Demo, utvärdering och retro Presentation av projektet och retrospektiv
 
-## 
+## 6. Riskanalys och Problemhantering
 
-## **5\. Tidsplan och Milstolpar**
 
-| Milstolpe | Beskrivning | Deadline |
-| ----- | ----- | ----- |
-| Projektstart | Kickoff och kravanalys | \[Datum\] |
-| Arkitekturdesign | Val och dokumentation av systemarkitektur | \[Datum\] |
-| Första prototyp | Grundläggande funktionalitet implementerad | \[Datum\] |
-| Testfas | Testning och buggfixar | \[Datum\] |
-| Slutleverans | Färdig produkt och dokumentation | \[Datum\] |
+## 7. Leveranser och Dokumentation
+* Frontend: Mobilapp med varningar och realtidsdata.
+* Backend: API för datainsamling och analys.
+* IoT: Sensornätverk med realtidsövervakning.
+* Dokumentation: README.md, API-DOCUMENTATION.md, TESTING.md, ARCHITECTURE.md.
 
-## **6\. Riskanalys och Plan för Problemhantering**
-
-**Identifierade risker:**
-
-* **Teknisk osäkerhet** – Oklarhet kring integrationer eller prestandafrågor  
-* **Resursbrist** – Brist på kompetens eller personal  
-* **Förseningar** – Oförutsedda problem kan påverka tidsplanen
-
-**Åtgärdsplan:**
-
-* Regelbundna riskanalyser och backup-planer  
-* Kontinuerlig kommunikation och avstämning  
-* Iterativa leveranser för att minska osäkerhet
-
-## **7\. Leveranser och Dokumentation**
-
-* **Kod och systemdokumentation** – Beskrivning av kodstruktur, API:er och arkitektur  
-* **Användardokumentation** – Manualer och guider  
-* **Testprotokoll** – Resultat och rapporter från testning  
-* **Slutrapport** – Sammanfattning av projektet och lärdomar
-
+## 8. Sammanfattning
+Project Sentinel skapar en tryggare arbetsmiljö genom realtidsövervakning av riskfyllda
+förhållanden. Genom smarta sensorer och avancerad dataanalys erbjuder systemet en
+proaktiv säkerhetslösning för högriskyrken.
+Vår ambition är att genomföra ett innovativt och affärsmässigt relevant projekt som gynnar
+såväl användare som arbetsgivare.
